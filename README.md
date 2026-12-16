@@ -39,8 +39,8 @@ English · [简体中文](README.zh-CN.md)
 | Platform | Availability |
 | --- | --- |
 | macOS 13+ · Apple Silicon | [Download the latest release](https://github.com/FLock-io/cortex-releases/releases/latest) |
-| Linux · x64 | [Download AppImage or .deb (0.10.1608)](https://github.com/FLock-io/cortex-releases/releases/tag/0.10.1608) |
-| Windows · x64 | [Download the installer (0.10.1608)](https://github.com/FLock-io/cortex-releases/releases/tag/0.10.1608) |
+| Linux · x64 | [Download AppImage or .deb](https://github.com/FLock-io/cortex-releases/releases/latest) |
+| Windows · x64 | [Download the installer](https://github.com/FLock-io/cortex-releases/releases/latest) |
 
 The latest release may not contain packages for every platform. Cortex is free to download; model provider charges may apply. Connect an API key or a compatible local model to get started.
 
