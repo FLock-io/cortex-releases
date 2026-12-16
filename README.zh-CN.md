@@ -39,8 +39,8 @@
 | 平台 | 下载状态 |
 | --- | --- |
 | macOS 13+ · Apple Silicon | [下载最新版本](https://github.com/FLock-io/cortex-releases/releases/latest) |
-| Linux · x64 | [下载 AppImage 或 .deb（0.10.1608）](https://github.com/FLock-io/cortex-releases/releases/tag/0.10.1608) |
-| Windows · x64 | [下载安装程序（0.10.1608）](https://github.com/FLock-io/cortex-releases/releases/tag/0.10.1608) |
+| Linux · x64 | [下载 AppImage 或 .deb](https://github.com/FLock-io/cortex-releases/releases/latest) |
+| Windows · x64 | [下载安装程序](https://github.com/FLock-io/cortex-releases/releases/latest) |
 
 最新发布版本不一定包含所有平台的安装包。Cortex 可免费下载，模型服务商可能收取费用；配置 API Key 或兼容的本地模型即可开始使用。
 
