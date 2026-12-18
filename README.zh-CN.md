@@ -4,9 +4,9 @@
 
 # Cortex
 
-**不止于通用 AI 工作台。**
+**用自己的模型，把本地文件整理成报告、幻灯片和数据看板。**
 
-[**Cortex by FLock.io**](https://cortex.flock.io/) 是由 [FLock.io](https://www.flock.io/) 打造的免费本地优先桌面 AI 智能体工作台（支持 macOS、Windows 与 Linux），让你的模型、文件、知识与创作汇聚在一起。
+[**Cortex by FLock.io**](https://cortex.flock.io/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=zh) 是由 [FLock.io](https://www.flock.io/) 打造的免费本地优先桌面 AI 智能体工作台（支持 macOS、Windows 与 Linux），让你的模型、文件、知识与创作汇聚在一起。
 
 [English](README.md) · 简体中文
 
@@ -14,11 +14,13 @@
 [![Downloads](https://img.shields.io/github/downloads/FLock-io/cortex-releases/total?color=1f9d55)](https://github.com/FLock-io/cortex-releases/releases)
 [![Stars](https://img.shields.io/github/stars/FLock-io/cortex-releases?style=flat&color=f59e0b)](https://github.com/FLock-io/cortex-releases/stargazers)
 
-[官网](https://cortex.flock.io/) · [帮助文档](https://cortex.flock.io/docs/) · [下载安装](#下载安装) · [更新日志](https://github.com/FLock-io/cortex-releases/releases) · [问题反馈](https://github.com/FLock-io/cortex-releases/issues)
+[官网](https://cortex.flock.io/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=zh) · [帮助文档](https://cortex.flock.io/docs/) · [下载安装](#下载安装) · [更新日志](https://github.com/FLock-io/cortex-releases/releases) · [问题反馈](https://github.com/FLock-io/cortex-releases/issues)
 
 <img src="assets/screenshot-hero.png" alt="Cortex 桌面工作台" width="1000" />
 
 </div>
+
+喜欢 Cortex？点击仓库顶部的 **☆ Star**，让更多人发现它。
 
 ## 你可以用 Cortex 做什么
 

@@ -4,9 +4,9 @@
 
 # Cortex
 
-**Beyond a general AI workspace.**
+**Turn local files into reports, slides and dashboards with your own AI models.**
 
-[**Cortex by FLock.io**](https://cortex.flock.io/) is a free, local-first desktop AI agent workspace for macOS, Windows, and Linux — built for your models, files, knowledge, and creative work by [FLock.io](https://www.flock.io/).
+[**Cortex by FLock.io**](https://cortex.flock.io/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=en) is a free, local-first desktop AI agent workspace for macOS, Windows, and Linux — built for your models, files, knowledge, and creative work by [FLock.io](https://www.flock.io/).
 
 English · [简体中文](README.zh-CN.md)
 
@@ -14,11 +14,13 @@ English · [简体中文](README.zh-CN.md)
 [![Downloads](https://img.shields.io/github/downloads/FLock-io/cortex-releases/total?color=1f9d55)](https://github.com/FLock-io/cortex-releases/releases)
 [![Stars](https://img.shields.io/github/stars/FLock-io/cortex-releases?style=flat&color=f59e0b)](https://github.com/FLock-io/cortex-releases/stargazers)
 
-[Website](https://cortex.flock.io/) · [Documentation](https://cortex.flock.io/docs/) · [Downloads](#download) · [Release notes](https://github.com/FLock-io/cortex-releases/releases) · [Feedback](https://github.com/FLock-io/cortex-releases/issues)
+[Website](https://cortex.flock.io/?utm_source=github&utm_medium=referral&utm_campaign=readme&utm_content=en) · [Documentation](https://cortex.flock.io/docs/) · [Downloads](#download) · [Release notes](https://github.com/FLock-io/cortex-releases/releases) · [Feedback](https://github.com/FLock-io/cortex-releases/issues)
 
 <img src="assets/screenshot-hero.png" alt="Cortex desktop workspace" width="1000" />
 
 </div>
+
+Enjoying Cortex? Click **☆ Star** at the top of this repository to help others discover it.
 
 ## What you can do
 
