@@ -50,4 +50,6 @@ The latest release may not contain packages for every platform. Cortex is free t
 
 Read the [documentation](https://cortex.flock.io/docs/), report a problem through [GitHub Issues](https://github.com/FLock-io/cortex-releases/issues), or contact [hello@flock.io](mailto:hello@flock.io) about business and custom builds.
 
-© 2026 [FLock.io](https://www.flock.io/). All rights reserved.
+[Terms of Use](https://cortex.flock.io/terms.html) | [Privacy Policy](https://cortex.flock.io/privacy.html)
+
+© 2026 FLock Technology Limited. All rights reserved.

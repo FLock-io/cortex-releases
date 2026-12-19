@@ -50,4 +50,6 @@
 
 查看[帮助文档](https://cortex.flock.io/docs/)，通过 [GitHub Issues](https://github.com/FLock-io/cortex-releases/issues) 反馈问题，或联系 [hello@flock.io](mailto:hello@flock.io) 咨询商务合作与定制。
 
-© 2026 [FLock.io](https://www.flock.io/). 保留所有权利。
+[使用条款](https://cortex.flock.io/terms.html) | [隐私政策](https://cortex.flock.io/privacy.html)
+
+© 2026 FLock Technology Limited. 保留所有权利。
